@@ -1,0 +1,1078 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDV Sabor da Fruta — Açaiteria</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'leaf-bright': '#83BB49',
+        'success': '#2C5000',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FFA0',
+        'on-success-container': '#0E2000',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE0B2',
+        'on-warning-container': '#4A2800',
+        'light-primary': '#4A1D54',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FDD6FF',
+        'light-on-primary-container': '#32043E',
+        'light-secondary': '#A4355E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E1',
+        'light-on-secondary-container': '#3F001B',
+        'light-tertiary': '#3C6A00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D1FFA0',
+        'light-on-tertiary-container': '#0E2000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFF7FA',
+        'light-on-background': '#1E1A1E',
+        'light-surface': '#FFF7FA',
+        'light-surface-dim': '#E1D7DD',
+        'light-surface-bright': '#FFF7FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF1F7',
+        'light-surface-container': '#F5EBF1',
+        'light-surface-container-high': '#EFE6EB',
+        'light-surface-container-highest': '#E9E0E6',
+        'light-on-surface': '#1E1A1E',
+        'light-surface-variant': '#EDDEEA',
+        'light-on-surface-variant': '#4D444D',
+        'light-outline': '#7F747E',
+        'light-outline-variant': '#D0C2CE',
+        'light-inverse-surface': '#342F33',
+        'light-inverse-on-surface': '#F8EEF4',
+        'light-inverse-primary': '#EDB3F4',
+        'dark-primary': '#EDB3F4',
+        'dark-on-primary': '#4A1D54',
+        'dark-primary-container': '#63346C',
+        'dark-on-primary-container': '#FDD6FF',
+        'dark-secondary': '#FFB1C5',
+        'dark-on-secondary': '#650030',
+        'dark-secondary-container': '#851C46',
+        'dark-on-secondary-container': '#FFD9E1',
+        'dark-tertiary': '#9DD761',
+        'dark-on-tertiary': '#1D3700',
+        'dark-tertiary-container': '#2C5000',
+        'dark-on-tertiary-container': '#D1FFA0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161216',
+        'dark-on-background': '#E9E0E6',
+        'dark-surface': '#161216',
+        'dark-surface-dim': '#161216',
+        'dark-surface-bright': '#3D383C',
+        'dark-surface-container-lowest': '#110D11',
+        'dark-surface-container-low': '#1E1A1E',
+        'dark-surface-container': '#231E22',
+        'dark-surface-container-high': '#2D282D',
+        'dark-surface-container-highest': '#383338',
+        'dark-on-surface': '#E9E0E6',
+        'dark-surface-variant': '#4D444D',
+        'dark-on-surface-variant': '#D0C2CE',
+        'dark-outline': '#998D98',
+        'dark-outline-variant': '#4D444D',
+        'dark-inverse-surface': '#E9E0E6',
+        'dark-inverse-on-surface': '#342F33',
+        'dark-inverse-primary': '#7D4C86',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Recursive"', 'sans-serif'],
+        'headline': ['"Recursive"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Recursive:wght@600;700&amp;family=Spline+Sans+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    dialog::backdrop {
+      background-color: rgba(30, 26, 30, 0.55);
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <!-- Root App Shell (min-h-screen per layout rule) -->
+  <div class="min-h-[1024px] max-w-3xl mx-auto flex flex-col bg-light-surface pb-28" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <!-- Brand Mark SVG (Sabor da Fruta) -->
+        <div class="w-11 h-11 rounded-md bg-light-primary flex items-center justify-center shrink-0">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 5C19 5 22 3 24 2C24 5.5 22 8.5 18.5 9.5" fill="#83BB49"></path>
+            <path d="M11 8C9 6.5 6.5 6.5 5 7.5C6 10 8.5 11.5 11.5 11" fill="#83BB49"></path>
+            <circle cx="15" cy="18" r="9.5" fill="#A4355E" stroke="#FFFFFF" stroke-width="2"></circle>
+            <circle cx="12.5" cy="15.5" r="2.2" fill="#FFFFFF" opacity="0.35"></circle>
+          </svg>
+        </div>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary leading-none">Sabor da Fruta</h1>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant mt-1">PDV Balcão • Açaiteria</p>
+        </div>
+      </div>
+
+      <!-- Primary Camera Action (Barcode + Product Recognition) -->
+      <button id="btn-open-camera" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded-md bg-light-tertiary text-light-on-tertiary font-label text-label-lg hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_camera</span>
+        <span data-design-text-token="label-lg">Câmera / Código</span>
+      </button>
+    </header>
+
+    <!-- Category Filter Chips -->
+    <nav aria-label="Categorias de produtos" class="px-page-margin pt-gutter-md pb-gutter-sm flex items-center gap-gutter-sm overflow-x-auto">
+      <button type="button" data-category="todos" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="cat-chip shrink-0 inline-flex items-center px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">Todos</span>
+      </button>
+      <button type="button" data-category="self-service" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center px-gutter-md py-2 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-variant transition-colors duration-state-change">
+        <span data-design-text-token="label-md">Sorvete / Açaí</span>
+      </button>
+      <button type="button" data-category="picoles" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center px-gutter-md py-2 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-variant transition-colors duration-state-change">
+        <span data-design-text-token="label-md">Picolés</span>
+      </button>
+      <button type="button" data-category="bolos" data-component-id="chip-filter" data-component-variant="filter" data-component-type="chip" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center px-gutter-md py-2 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-variant transition-colors duration-state-change">
+        <span data-design-text-token="label-md">Bolos &amp; Sobremesas</span>
+      </button>
+    </nav>
+
+    <!-- Main Product Photo Grid -->
+    <main class="flex-1 px-page-margin py-gutter-sm">
+      <div id="product-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md items-stretch">
+        <!-- Populated by JS -->
+      </div>
+    </main>
+
+    <!-- Fixed Bottom Cart Summary Dock -->
+    <footer class="fixed bottom-0 left-0 right-0 z-20 bg-light-surface-container-lowest border-t border-light-outline-variant shadow-lg">
+      <div class="max-w-3xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <button id="btn-open-cart" type="button" class="flex items-center gap-gutter-md text-left rounded-md p-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <div class="relative w-12 h-12 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shopping_cart</span>
+            <span id="cart-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-6 h-6 px-1 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-sm flex items-center justify-center tabular-nums">0</span>
+          </div>
+          <div>
+            <p id="cart-count-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Carrinho vazio</p>
+            <p id="cart-total-label" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-primary tabular-nums">R$ 0,00</p>
+          </div>
+        </button>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="btn-view-cart-secondary" type="button" disabled class="px-gutter-md py-3.5 rounded-md bg-light-surface-container-high text-light-on-surface font-label text-label-lg disabled:bg-light-surface-container disabled:text-light-on-surface-variant disabled:pointer-events-none hover:bg-light-surface-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Ver itens</span>
+          </button>
+          <button id="btn-checkout" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" disabled class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg disabled:bg-light-surface-container-high disabled:text-light-on-surface-variant disabled:pointer-events-none hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change">
+            <span data-design-text-token="label-lg">Fechar venda</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODAL 1: Product Quantity & Live Price Calculation -->
+  <dialog id="modal-quantity" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="qty-modal-title" class="w-full max-w-md rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-lg shadow-xl border border-light-outline-variant">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <img id="qty-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDgOO8Ax4FgyAr5_oovNyeuNS_ppCzgqiEyIm3YVbgixcc_XLw9RlTSwcZI8DLvnrsVGAK9H8Aq5nrDkCyAw1bpO-EWuJg6hiINmPLqb2QoL9dOBMDAX9_Syh-PlDJmUOzRNbTeC3ydMWUzvNFa35mwEADDRmeESooBgh60n0ullECD4fCaUQ3zT0Si7EmHf9X6SwPfpR1SSgkn5BQlf1H9NyMN5NbGMboYB4N-4Xh1XCcaL52iKehX7-s" alt class="w-16 h-16 rounded-md object-cover border border-light-outline-variant shrink-0">
+        <div>
+          <h2 id="qty-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Produto</h2>
+          <p id="qty-unit-price" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">R$ 0,00 / un.</p>
+        </div>
+      </div>
+      <button type="button" data-close-modal="modal-quantity" aria-label="Fechar janela" class="w-10 h-10 rounded-full bg-light-surface-container-high text-light-on-surface inline-flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <!-- Quantity Display + Stepper (Unit Mode) -->
+    <div id="qty-stepper-box" class="bg-light-surface-container-low rounded-lg p-gutter-md mb-gutter-md flex items-center justify-between gap-gutter-md">
+      <button id="qty-minus" type="button" aria-label="Diminuir quantidade" class="w-12 h-12 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface inline-flex items-center justify-center active:scale-95">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">remove</span>
+      </button>
+      <div class="text-center">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Quantidade</span>
+        <span id="qty-value" data-design-text-token="display-lg-mobile" class="font-mono text-display-lg-mobile text-light-primary tabular-nums">1</span>
+      </div>
+      <button id="qty-plus" type="button" aria-label="Aumentar quantidade" class="w-12 h-12 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface inline-flex items-center justify-center active:scale-95">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+      </button>
+    </div>
+
+    <!-- Scale Value Display + Camera Shortcut (Weight Mode for Ice Cream) -->
+    <div id="scale-value-box" class="hidden bg-light-surface-container-low rounded-lg p-gutter-md mb-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Valor da balança</span>
+          <span id="scale-price-display" data-design-text-token="display-lg-mobile" class="font-mono text-display-lg-mobile text-light-primary tabular-nums">R$ 0,00</span>
+        </div>
+        <button id="btn-scan-scale-from-modal" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-md bg-light-tertiary text-light-on-tertiary font-label text-label-md hover:opacity-95 active:scale-95 shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+          <span data-design-text-token="label-md">Ler balança</span>
+        </button>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Digite o valor mostrado na balança ou aponte a câmera para o visor.</p>
+    </div>
+
+    <!-- Tactile Numeric Keypad -->
+    <div class="grid grid-cols-3 gap-gutter-sm mb-gutter-md">
+      <button type="button" data-key="1" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">1</button>
+      <button type="button" data-key="2" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">2</button>
+      <button type="button" data-key="3" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">3</button>
+      <button type="button" data-key="4" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">4</button>
+      <button type="button" data-key="5" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">5</button>
+      <button type="button" data-key="6" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">6</button>
+      <button type="button" data-key="7" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">7</button>
+      <button type="button" data-key="8" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">8</button>
+      <button type="button" data-key="9" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">9</button>
+      <button type="button" id="qty-clear" class="py-3 rounded-md bg-light-surface-container text-light-on-surface-variant font-label text-label-lg hover:bg-light-surface-variant">Limpar</button>
+      <button type="button" data-key="0" class="keypad-btn py-3 rounded-md bg-light-surface-container-high text-light-on-surface font-mono text-title-lg hover:bg-light-surface-variant active:scale-95">0</button>
+      <button type="button" id="qty-backspace" aria-label="Apagar dígito" class="py-3 rounded-md bg-light-surface-container text-light-on-surface-variant inline-flex items-center justify-center hover:bg-light-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">backspace</span>
+      </button>
+    </div>
+
+    <!-- Live Subtotal & Add Button -->
+    <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+      <div>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Valor calculado</span>
+        <span id="qty-subtotal" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-primary tabular-nums">R$ 0,00</span>
+      </div>
+      <button id="btn-confirm-add" type="button" class="px-gutter-lg py-3.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg disabled:bg-light-surface-container-high disabled:text-light-on-surface-variant disabled:pointer-events-none hover:opacity-95 active:scale-[0.98]">
+        <span data-design-text-token="label-lg">Adicionar ao carrinho</span>
+      </button>
+    </div>
+  </dialog>
+
+  <!-- MODAL 2: Camera Scanner (Barcode + AI Product Recognition) -->
+  <dialog id="modal-camera" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="camera-modal-title" class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-lg shadow-xl border border-light-outline-variant">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 id="camera-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Leitura por câmera</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Leia um código de barras ou aponte para o produto.</p>
+      </div>
+      <button type="button" data-close-modal="modal-camera" aria-label="Fechar câmera" class="w-10 h-10 rounded-full bg-light-surface-container-high text-light-on-surface inline-flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <!-- Mode Switcher -->
+    <div class="grid grid-cols-3 gap-gutter-xs p-1 rounded-md bg-light-surface-container mb-gutter-md">
+      <button id="cam-mode-barcode" type="button" class="py-2.5 px-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">barcode_scanner</span>
+        <span data-design-text-token="label-md">Código</span>
+      </button>
+      <button id="cam-mode-vision" type="button" class="py-2.5 px-2 rounded-sm text-light-on-surface-variant font-label text-label-md inline-flex items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">center_focus_strong</span>
+        <span data-design-text-token="label-md">Produto</span>
+      </button>
+      <button id="cam-mode-scale" type="button" class="py-2.5 px-2 rounded-sm text-light-on-surface-variant font-label text-label-md inline-flex items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">scale</span>
+        <span data-design-text-token="label-md">Balança</span>
+      </button>
+    </div>
+
+    <!-- Viewfinder -->
+    <div class="relative rounded-lg bg-light-inverse-surface text-light-inverse-on-surface overflow-hidden h-56 flex flex-col items-center justify-center mb-gutter-md">
+      <video id="camera-video" autoplay playsinline muted class="hidden absolute inset-0 w-full h-full object-cover"></video>
+      <!-- Simulated / Overlay Reticle -->
+      <div id="camera-reticle" class="relative z-10 w-60 h-32 border-2 border-leaf-bright rounded-md flex flex-col items-center justify-center p-gutter-sm bg-light-inverse-surface/60">
+        <span id="camera-reticle-icon" class="material-symbols-outlined text-display-lg-mobile text-leaf-bright mb-1" aria-hidden="true">barcode_scanner</span>
+        <p id="camera-reticle-text" data-design-text-token="label-md" class="font-label text-label-md text-center text-light-inverse-on-surface">Posicione o código de barras na área verde</p>
+      </div>
+      <!-- Detection Result Banner -->
+      <div id="camera-detected-banner" class="hidden relative z-20 mt-gutter-sm px-gutter-md py-2 rounded-full bg-success text-on-success font-label text-label-md items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+        <span id="camera-detected-label">Produto identificado!</span>
+      </div>
+    </div>
+
+    <!-- Demo Simulation Shortcuts for Client Presentation -->
+    <div class="bg-light-surface-container-low rounded-lg p-gutter-md">
+      <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant mb-gutter-sm">Simular leitura para demonstração:</p>
+      <div class="flex flex-wrap gap-gutter-sm">
+        <button type="button" data-sim-id="picole_frutas" data-sim-mode="barcode" class="sim-scan-btn px-3 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface hover:border-light-primary">
+          Código 789100024 (Picolé)
+        </button>
+        <button type="button" data-sim-id="bolo_cenoura" data-sim-mode="vision" class="sim-scan-btn px-3 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface hover:border-light-primary">
+          IA: Bolo de Cenoura
+        </button>
+        <button type="button" data-sim-id="sorvete_acai" data-sim-mode="scale" data-sim-price="18.45" class="sim-scan-btn px-3 py-2 rounded-md bg-light-tertiary-container border border-light-tertiary font-label text-label-md text-light-on-tertiary-container hover:opacity-90">
+          Balança: R$ 18,45 (Sorvete/Açaí)
+        </button>
+        <button type="button" data-sim-id="sorvete_acai" data-sim-mode="scale" data-sim-price="27.90" class="sim-scan-btn px-3 py-2 rounded-md bg-light-tertiary-container border border-light-tertiary font-label text-label-md text-light-on-tertiary-container hover:opacity-90">
+          Balança: R$ 27,90 (Sorvete/Açaí)
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL 3: Cart Review Drawer -->
+  <dialog id="modal-cart" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="cart-modal-title" class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-lg shadow-xl border border-light-outline-variant">
+    <header class="flex items-center justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 id="cart-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Itens da venda</h2>
+        <p id="cart-modal-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Confira as quantidades antes de fechar.</p>
+      </div>
+      <button type="button" data-close-modal="modal-cart" aria-label="Fechar carrinho" class="w-10 h-10 rounded-full bg-light-surface-container-high text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div id="cart-items-list" class="flex flex-col gap-gutter-sm max-h-80 overflow-y-auto mb-gutter-md">
+      <!-- Populated by JS -->
+    </div>
+
+    <footer class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+      <button id="btn-clear-cart" type="button" class="px-gutter-md py-3 rounded-md bg-light-error-container text-light-on-error-container font-label text-label-md">
+        <span data-design-text-token="label-md">Limpar</span>
+      </button>
+      <div class="flex items-center gap-gutter-md">
+        <div class="text-right">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Total</span>
+          <span id="cart-drawer-total" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-primary tabular-nums">R$ 0,00</span>
+        </div>
+        <button id="btn-drawer-checkout" type="button" class="px-gutter-lg py-3.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Fechar venda</span>
+        </button>
+      </div>
+    </footer>
+  </dialog>
+
+  <!-- MODAL 4: Checkout, Split Payment & Digital Receipt -->
+  <dialog id="modal-checkout" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="checkout-modal-title" class="w-full max-w-xl rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-lg shadow-xl border border-light-outline-variant">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 id="checkout-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Fechamento da venda</h2>
+        <p id="checkout-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Escolha a forma de pagamento ou divida entre clientes.</p>
+      </div>
+      <button type="button" data-close-modal="modal-checkout" aria-label="Fechar pagamento" class="w-10 h-10 rounded-full bg-light-surface-container-high text-light-on-surface inline-flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <!-- STEP A: Payment Selection (Single or Split) -->
+    <div id="checkout-step-payment">
+      <!-- Total Banner -->
+      <div class="bg-light-primary-container text-light-on-primary-container rounded-lg p-gutter-md mb-gutter-md flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-title text-title-md">Total a pagar</span>
+        <span id="checkout-total-amount" data-design-text-token="display-lg-mobile" class="font-mono text-display-lg-mobile tabular-nums">R$ 0,00</span>
+      </div>
+
+      <!-- Single vs Split Toggle -->
+      <div class="grid grid-cols-2 gap-gutter-sm p-1 rounded-md bg-light-surface-container mb-gutter-md">
+        <button id="pay-mode-single" type="button" class="py-2.5 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">
+          <span data-design-text-token="label-md">Pagamento único</span>
+        </button>
+        <button id="pay-mode-split" type="button" class="py-2.5 px-3 rounded-sm text-light-on-surface-variant font-label text-label-md">
+          <span data-design-text-token="label-md">Dividir para mais pessoas</span>
+        </button>
+      </div>
+
+      <!-- Single Payment View -->
+      <div id="panel-single-payment">
+        <div class="grid grid-cols-2 gap-gutter-sm mb-gutter-md">
+          <button type="button" data-method="Pix" class="single-method-btn p-gutter-md rounded-lg border-2 border-light-primary bg-light-surface-container-low flex items-center gap-gutter-sm text-left">
+            <span class="material-symbols-outlined text-headline-md text-light-tertiary" aria-hidden="true">qr_code_2</span>
+            <div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">Pix</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Aprovação na hora</span>
+            </div>
+          </button>
+          <button type="button" data-method="Cartão de Crédito" class="single-method-btn p-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest flex items-center gap-gutter-sm text-left">
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">credit_card</span>
+            <div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">Crédito</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Maquininha</span>
+            </div>
+          </button>
+          <button type="button" data-method="Cartão de Débito" class="single-method-btn p-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest flex items-center gap-gutter-sm text-left">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">payments</span>
+            <div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">Débito</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Maquininha</span>
+            </div>
+          </button>
+          <button type="button" data-method="Dinheiro" class="single-method-btn p-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest flex items-center gap-gutter-sm text-left">
+            <span class="material-symbols-outlined text-headline-md text-light-tertiary" aria-hidden="true">attach_money</span>
+            <div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">Dinheiro</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Espécie no caixa</span>
+            </div>
+          </button>
+        </div>
+
+        <button id="btn-confirm-single-pay" type="button" class="w-full py-4 rounded-md bg-light-tertiary text-light-on-tertiary font-label text-label-lg hover:opacity-95 active:scale-[0.99]">
+          <span data-design-text-token="label-lg">Confirmar pagamento via Pix</span>
+        </button>
+      </div>
+
+      <!-- Split Payment View -->
+      <div id="panel-split-payment" class="hidden">
+        <div class="flex items-center justify-between bg-light-surface-container-low rounded-lg p-gutter-md mb-gutter-md">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dividir entre quantas pessoas?</span>
+          <div class="flex items-center gap-gutter-sm">
+            <button id="split-minus" type="button" aria-label="Menos uma pessoa" class="w-10 h-10 rounded-md bg-light-surface-container-lowest border border-light-outline-variant inline-flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">remove</span>
+            </button>
+            <span id="split-people-count" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-primary px-2 tabular-nums">2</span>
+            <button id="split-plus" type="button" aria-label="Mais uma pessoa" class="w-10 h-10 rounded-md bg-light-surface-container-lowest border border-light-outline-variant inline-flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="split-list" class="flex flex-col gap-gutter-sm max-h-60 overflow-y-auto mb-gutter-md">
+          <!-- Populated by JS -->
+        </div>
+
+        <button id="btn-finish-split" type="button" disabled class="w-full py-4 rounded-md bg-light-tertiary text-light-on-tertiary font-label text-label-lg disabled:opacity-40 disabled:pointer-events-none">
+          <span data-design-text-token="label-lg">Concluir e gerar comprovante</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP B: Digital Receipt & Send to Customer -->
+    <div id="checkout-step-receipt" class="hidden">
+      <div class="bg-success-container text-on-success-container rounded-lg p-gutter-md mb-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md">Venda concluída com sucesso!</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md">Comprovante pronto para envio ao cliente.</p>
+        </div>
+      </div>
+
+      <!-- Receipt Preview -->
+      <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md mb-gutter-md">
+        <div class="flex items-center justify-between pb-gutter-sm mb-gutter-sm border-b border-light-outline-variant">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Sabor da Fruta Açaiteria</span>
+          <span id="receipt-datetime" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Agora</span>
+        </div>
+        <div id="receipt-items" class="flex flex-col gap-1 mb-gutter-sm font-mono text-mono-sm text-light-on-surface">
+          <!-- Populated by JS -->
+        </div>
+        <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+          <span id="receipt-payment-info" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Pago via Pix</span>
+          <span id="receipt-total" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-primary tabular-nums">R$ 0,00</span>
+        </div>
+      </div>
+
+      <!-- Send Receipt Controls -->
+      <div class="mb-gutter-md">
+        <label for="customer-contact" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface block mb-gutter-xs">Enviar comprovante para o cliente (WhatsApp ou E-mail)</label>
+        <div class="flex gap-gutter-sm">
+          <input id="customer-contact" type="text" placeholder="(11) 99999-9999 ou cliente@email.com" class="flex-1 rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+          <button id="btn-send-receipt" type="button" class="px-gutter-md py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center gap-gutter-xs shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+            <span data-design-text-token="label-lg">Enviar</span>
+          </button>
+        </div>
+        <p id="receipt-sent-feedback" class="hidden mt-gutter-sm font-label text-label-md text-light-tertiary"></p>
+      </div>
+
+      <button id="btn-new-sale" type="button" class="w-full py-3.5 rounded-md bg-light-surface-container-high text-light-on-surface font-label text-label-lg hover:bg-light-surface-variant">
+        <span data-design-text-token="label-lg">Iniciar nova venda</span>
+      </button>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="8516bbff88f4d0f9===../../images/acai_morango.jpg|||edc3889f29221ec9===../../images/picole_frutas.jpg|||3160b2fee291d901===../../images/picole_chocolate.jpg|||8f998bb3709d1f9d===../../images/bolo_cenoura.jpg|||8542ca407a432641===../../images/petit_gateau.jpg">
+    (function () {
+      const PRODUCTS = [
+        { id: 'sorvete_acai', name: 'Sorvete / Açaí', category: 'self-service', price: 0, byWeight: true, barcode: '789100011', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCD8f7RyC_xz9nGSPPxvX2zppailjMOvtz-AUVOLXKWyTlRrrUv6KcDLZf1nHeaUpGYbH7OgVIh6uC7kJ6wh5MhT9yaii3AQ5JWpSqHWGdbDc_COMeHrVy_ATKupTU-8Mz_WwnYnY4f_CpgwOLXiswPB3rIEUkFlCP_v9LbdPPc2GeSoFr12DTf2cUE7G-f9UzVia1flWyRkgO650ftvUoY6PskDIqt0k2YZjoOknZjR-qoD4IQ' },
+        { id: 'picole_frutas', name: 'Picolé Frutas Vermelhas', category: 'picoles', price: 9.50, byWeight: false, barcode: '789100024', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCJ6eZ9NCOK7MnVhCKoRImN93KRR0Pv0xWta-OoVdhxlUh_p9Q47lZSQ7kmZ3uN5eSzQjyO1jTAV53T2arHZhQPOKdTenyXA6P9leH0Lk5-JNFltwePiJItVoW6IHCXTwzPCt_cjZ3qyO5vkiniDRLZ3JQdmHDJC5yrnDa7vsg1JZohdZTiydaVRbqF7LMcPr4796jG5bhrnSUoG1aj5T_LQhq7UuMaEDBguZ8Ob2dypvkwPGt8Aw' },
+        { id: 'picole_chocolate', name: 'Picolé Chocolate Belga', category: 'picoles', price: 11.00, byWeight: false, barcode: '789100025', img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6SknfTCLWgT-f1L7x-3oXjrO2-WYJ7zfyIH5mQ5nnT7_XKKBxXzV26MY_RsJpu6s91mtCBs8hzymKff3WvI-GO3g5ZRpqxJGqvbE6dffgn8ex56WZraqqliWQYw_j-9JhoMGM3d6vuErM4bZGsK-K87NAtudE-a9aP6S_4MVLpWwLh0yaYzznhHmyz_uHYY_SfnjkBEtRuJL4T1ECyhvK-0D4Q_s-JqmH01_o6pUOscqvheK4wEK2Tz8' },
+        { id: 'bolo_cenoura', name: 'Bolo de Cenoura', category: 'bolos', price: 15.00, byWeight: false, barcode: '789100031', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB78SENwrpSJhYJPaoZngU2xVEZD3bCqoN3Y5m2-vS0tVPTKNfVDSpp2FCRKoZrtMlVxBZ4nU8ImRfDX1o4pTtZQ1dWgnLx6fv0H86uBvQtYFNAYkb4F4bDqAbgMoSQl1g0DQyrB4T_ZNRTpaU_B-7Zci3GcNmNGK0c971QowjFUx8WN4_u_11Hs7iMr7lmOosFRGb3YlCFWjw9gHFQ6fH-9MsyQ8YLkL-G5lkcsxmlhoZbRqQz' },
+        { id: 'petit_gateau', name: 'Petit Gâteau c/ Sorvete', category: 'bolos', price: 24.50, byWeight: false, barcode: '789100032', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBWDznkw46soqmK5tA9bNDf4WYfOicVcN-S2S1Wn0KhniIZ0l38CsKoAQfhJQ6E5rCjFvcgqKG02tC5nuQ-snYDgb0Eqmm90AehGv21StrOQKR4KLOEVt5HpCa_vdvxNSNzHtP2WKfcytwsQXVgOVCZ09jrEDkRTOpQNUq38iBEC5xFxbnMARodHgrcPv6z6WFfTt-SYIQxLAEjSTfKYRj9aJPNxFRFXAkMvEvg_HL_hj1BsMTU' }
+      ];
+
+      let activeCategory = 'todos';
+      let cart = []; // { product, qty, customTotal? }
+      let selectedProduct = null;
+      let qtyInputStr = '1';
+      let scaleCentsStr = '0';
+      let pendingScaleProductId = null;
+      let selectedSingleMethod = 'Pix';
+      let splitPeople = 2;
+      let splitPayments = []; // { person: 1, amount: 0, method: 'Pix', paid: false }
+      let cameraStream = null;
+
+      const formatBRL = (val) => val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+
+      const productGrid = document.getElementById('product-grid');
+      const cartBadge = document.getElementById('cart-badge');
+      const cartCountLabel = document.getElementById('cart-count-label');
+      const cartTotalLabel = document.getElementById('cart-total-label');
+      const btnViewCartSec = document.getElementById('btn-view-cart-secondary');
+      const btnCheckout = document.getElementById('btn-checkout');
+
+      function getItemTotal(item) {
+        return item.product.byWeight ? item.customTotal : item.product.price * item.qty;
+      }
+
+      function getCartTotal() {
+        return cart.reduce((sum, item) => sum + getItemTotal(item), 0);
+      }
+
+      function getCartCount() {
+        return cart.reduce((sum, item) => sum + item.qty, 0);
+      }
+
+      function renderProducts() {
+        const filtered = activeCategory === 'todos' ? PRODUCTS : PRODUCTS.filter(p => p.category === activeCategory);
+        productGrid.innerHTML = filtered.map(p => {
+          const totalQtyInCart = cart.filter(c => c.product.id === p.id).reduce((s, c) => s + c.qty, 0);
+          const badgeHtml = totalQtyInCart > 0
+            ? `<span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm tabular-nums shadow">${totalQtyInCart}x</span>`
+            : '';
+          const priceLabel = p.byWeight ? 'Por peso (balança)' : formatBRL(p.price);
+          return `
+            <article
+              role="button"
+              tabindex="0"
+              data-product-id="${p.id}"
+              data-component-id="card-interactive-2"
+              data-component-type="card"
+              data-component-variant="interactive"
+              class="product-card relative rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col text-left cursor-pointer hover:border-light-primary active:scale-[0.98] transition-transform duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+            >
+              ${badgeHtml}
+              <img src="${p.img}" alt="${p.name}" class="w-full h-36 object-cover bg-light-surface-container" />
+              <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs w-full">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-balance">${p.name}</h3>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">${priceLabel}</p>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        document.querySelectorAll('.product-card').forEach(card => {
+          card.addEventListener('click', () => openQuantityModal(card.dataset.productId));
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openQuantityModal(card.dataset.productId);
+            }
+          });
+        });
+      }
+
+      function updateCartBar() {
+        const count = getCartCount();
+        const total = getCartTotal();
+        if (count > 0) {
+          cartBadge.textContent = count;
+          cartBadge.classList.remove('hidden');
+          cartCountLabel.textContent = count === 1 ? '1 item no carrinho' : `${count} itens no carrinho`;
+          btnViewCartSec.disabled = false;
+          btnCheckout.disabled = false;
+        } else {
+          cartBadge.classList.add('hidden');
+          cartCountLabel.textContent = 'Carrinho vazio';
+          btnViewCartSec.disabled = true;
+          btnCheckout.disabled = true;
+        }
+        cartTotalLabel.textContent = formatBRL(total);
+        renderProducts();
+      }
+
+      // Category chips
+      document.querySelectorAll('.cat-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          activeCategory = chip.dataset.category;
+          document.querySelectorAll('.cat-chip').forEach(c => {
+            const isSel = c.dataset.category === activeCategory;
+            c.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+            c.classList.toggle('bg-light-primary', isSel);
+            c.classList.toggle('text-light-on-primary', isSel);
+            c.classList.toggle('bg-light-surface-container-high', !isSel);
+            c.classList.toggle('text-light-on-surface-variant', !isSel);
+          });
+          renderProducts();
+        });
+      });
+
+      // Modal 1: Quantity OR Weight Scale Input
+      const modalQty = document.getElementById('modal-quantity');
+      const qtyStepperBox = document.getElementById('qty-stepper-box');
+      const scaleValueBox = document.getElementById('scale-value-box');
+      const btnConfirmAdd = document.getElementById('btn-confirm-add');
+
+      function openQuantityModal(productId, prefillScaleCents) {
+        selectedProduct = PRODUCTS.find(p => p.id === productId);
+        if (!selectedProduct) return;
+        qtyInputStr = '1';
+        scaleCentsStr = prefillScaleCents ? String(prefillScaleCents) : '0';
+        document.getElementById('qty-product-img').src = selectedProduct.img;
+        document.getElementById('qty-product-img').alt = selectedProduct.name;
+        document.getElementById('qty-modal-title').textContent = selectedProduct.name;
+
+        if (selectedProduct.byWeight) {
+          document.getElementById('qty-unit-price').textContent = 'Venda por peso • Balança';
+          qtyStepperBox.classList.add('hidden');
+          scaleValueBox.classList.remove('hidden');
+        } else {
+          document.getElementById('qty-unit-price').textContent = `${formatBRL(selectedProduct.price)} / un.`;
+          qtyStepperBox.classList.remove('hidden');
+          scaleValueBox.classList.add('hidden');
+        }
+        refreshQuantityDisplay();
+        modalQty.showModal();
+      }
+
+      function getScaleAmount() {
+        return (parseInt(scaleCentsStr || '0', 10) || 0) / 100;
+      }
+
+      function refreshQuantityDisplay() {
+        if (selectedProduct && selectedProduct.byWeight) {
+          const val = getScaleAmount();
+          document.getElementById('scale-price-display').textContent = formatBRL(val);
+          document.getElementById('qty-subtotal').textContent = formatBRL(val);
+          btnConfirmAdd.disabled = val <= 0;
+        } else {
+          const qty = Math.max(1, parseInt(qtyInputStr || '1', 10));
+          document.getElementById('qty-value').textContent = qty;
+          document.getElementById('qty-subtotal').textContent = formatBRL(qty * selectedProduct.price);
+          btnConfirmAdd.disabled = false;
+        }
+      }
+
+      document.getElementById('qty-minus').addEventListener('click', () => {
+        const cur = Math.max(1, parseInt(qtyInputStr || '1', 10));
+        qtyInputStr = String(Math.max(1, cur - 1));
+        refreshQuantityDisplay();
+      });
+      document.getElementById('qty-plus').addEventListener('click', () => {
+        const cur = Math.max(1, parseInt(qtyInputStr || '1', 10));
+        qtyInputStr = String(cur + 1);
+        refreshQuantityDisplay();
+      });
+      document.querySelectorAll('.keypad-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.key;
+          if (selectedProduct && selectedProduct.byWeight) {
+            scaleCentsStr = (scaleCentsStr === '0' ? k : scaleCentsStr + k).slice(0, 6);
+          } else {
+            qtyInputStr = qtyInputStr === '1' && k !== '0' ? k : (qtyInputStr + k).slice(0, 3);
+          }
+          refreshQuantityDisplay();
+        });
+      });
+      document.getElementById('qty-clear').addEventListener('click', () => {
+        if (selectedProduct && selectedProduct.byWeight) scaleCentsStr = '0';
+        else qtyInputStr = '1';
+        refreshQuantityDisplay();
+      });
+      document.getElementById('qty-backspace').addEventListener('click', () => {
+        if (selectedProduct && selectedProduct.byWeight) {
+          scaleCentsStr = scaleCentsStr.length > 1 ? scaleCentsStr.slice(0, -1) : '0';
+        } else {
+          qtyInputStr = qtyInputStr.length > 1 ? qtyInputStr.slice(0, -1) : '1';
+        }
+        refreshQuantityDisplay();
+      });
+      btnConfirmAdd.addEventListener('click', () => {
+        if (selectedProduct.byWeight) {
+          const val = getScaleAmount();
+          if (val <= 0) return;
+          cart.push({ product: selectedProduct, qty: 1, customTotal: val });
+        } else {
+          const qty = Math.max(1, parseInt(qtyInputStr || '1', 10));
+          const existing = cart.find(c => c.product.id === selectedProduct.id && !c.product.byWeight);
+          if (existing) existing.qty += qty;
+          else cart.push({ product: selectedProduct, qty });
+        }
+        modalQty.close();
+        updateCartBar();
+      });
+
+      // Modal 2: Camera (Barcode, Vision, Scale Display)
+      const modalCamera = document.getElementById('modal-camera');
+      const camVideo = document.getElementById('camera-video');
+      const camDetectedBanner = document.getElementById('camera-detected-banner');
+
+      function setCameraMode(mode) {
+        const activeCls = 'py-2.5 px-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center justify-center gap-gutter-xs';
+        const idleCls = 'py-2.5 px-2 rounded-sm text-light-on-surface-variant font-label text-label-md inline-flex items-center justify-center gap-gutter-xs';
+        document.getElementById('cam-mode-barcode').className = mode === 'barcode' ? activeCls : idleCls;
+        document.getElementById('cam-mode-vision').className = mode === 'vision' ? activeCls : idleCls;
+        document.getElementById('cam-mode-scale').className = mode === 'scale' ? activeCls : idleCls;
+
+        if (mode === 'barcode') {
+          document.getElementById('camera-reticle-icon').textContent = 'barcode_scanner';
+          document.getElementById('camera-reticle-text').textContent = 'Posicione o código de barras na área verde';
+        } else if (mode === 'vision') {
+          document.getElementById('camera-reticle-icon').textContent = 'center_focus_strong';
+          document.getElementById('camera-reticle-text').textContent = 'Aponte a câmera para reconhecer o produto';
+        } else {
+          document.getElementById('camera-reticle-icon').textContent = 'scale';
+          document.getElementById('camera-reticle-text').textContent = 'Aponte a câmera para o visor da balança';
+        }
+      }
+
+      document.getElementById('cam-mode-barcode').addEventListener('click', () => setCameraMode('barcode'));
+      document.getElementById('cam-mode-vision').addEventListener('click', () => setCameraMode('vision'));
+      document.getElementById('cam-mode-scale').addEventListener('click', () => setCameraMode('scale'));
+
+      async function openCameraModal(initialMode) {
+        camDetectedBanner.classList.add('hidden');
+        camDetectedBanner.classList.remove('inline-flex');
+        setCameraMode(initialMode || 'barcode');
+        modalCamera.showModal();
+        try {
+          if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+            cameraStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } });
+            camVideo.srcObject = cameraStream;
+            camVideo.classList.remove('hidden');
+          }
+        } catch (e) {
+          camVideo.classList.add('hidden');
+        }
+      }
+
+      document.getElementById('btn-open-camera').addEventListener('click', () => {
+        pendingScaleProductId = null;
+        openCameraModal('barcode');
+      });
+
+      document.getElementById('btn-scan-scale-from-modal').addEventListener('click', () => {
+        pendingScaleProductId = selectedProduct ? selectedProduct.id : 'sorvete_acai';
+        modalQty.close();
+        openCameraModal('scale');
+      });
+
+      function stopCamera() {
+        if (cameraStream) {
+          cameraStream.getTracks().forEach(t => t.stop());
+          cameraStream = null;
+        }
+      }
+
+      document.querySelectorAll('.sim-scan-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const mode = btn.dataset.simMode;
+          setCameraMode(mode);
+          const targetId = (mode === 'scale' && pendingScaleProductId) ? pendingScaleProductId : btn.dataset.simId;
+          const prod = PRODUCTS.find(p => p.id === targetId);
+          if (!prod) return;
+
+          const simPrice = btn.dataset.simPrice ? parseFloat(btn.dataset.simPrice) : null;
+          document.getElementById('camera-detected-label').textContent = simPrice
+            ? `Visor lido: ${formatBRL(simPrice)}`
+            : `Identificado: ${prod.name}`;
+          camDetectedBanner.classList.remove('hidden');
+          camDetectedBanner.classList.add('inline-flex');
+
+          setTimeout(() => {
+            stopCamera();
+            modalCamera.close();
+            pendingScaleProductId = null;
+            if (simPrice) {
+              openQuantityModal(prod.id, Math.round(simPrice * 100));
+            } else {
+              openQuantityModal(prod.id);
+            }
+          }, 650);
+        });
+      });
+
+      // Modal 3: Cart Drawer
+      const modalCart = document.getElementById('modal-cart');
+      function renderCartDrawer() {
+        const list = document.getElementById('cart-items-list');
+        if (cart.length === 0) {
+          list.innerHTML = `<p class="font-body text-body-md text-light-on-surface-variant py-4 text-center">Nenhum item no carrinho.</p>`;
+        } else {
+          list.innerHTML = cart.map((item, idx) => {
+            const subInfo = item.product.byWeight
+              ? 'Por peso (balança)'
+              : `${item.qty}x ${formatBRL(item.product.price)}`;
+            return `
+              <div class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                <img src="${item.product.img}" alt="${item.product.name}" class="w-12 h-12 rounded-sm object-cover shrink-0" />
+                <div class="flex-1 min-w-0">
+                  <p class="font-title text-title-md text-light-on-surface">${item.product.name}</p>
+                  <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${subInfo}</p>
+                </div>
+                <p class="font-mono text-mono-md text-light-primary tabular-nums">${formatBRL(getItemTotal(item))}</p>
+                <button type="button" data-remove-idx="${idx}" aria-label="Remover item" class="remove-item-btn w-9 h-9 rounded-full bg-light-surface-container-high text-light-on-surface inline-flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                </button>
+              </div>
+            `;
+          }).join('');
+          document.querySelectorAll('.remove-item-btn').forEach(b => {
+            b.addEventListener('click', () => {
+              cart.splice(parseInt(b.dataset.removeIdx, 10), 1);
+              updateCartBar();
+              renderCartDrawer();
+              if (cart.length === 0) modalCart.close();
+            });
+          });
+        }
+        document.getElementById('cart-drawer-total').textContent = formatBRL(getCartTotal());
+      }
+
+      document.getElementById('btn-open-cart').addEventListener('click', () => {
+        if (cart.length === 0) return;
+        renderCartDrawer();
+        modalCart.showModal();
+      });
+      btnViewCartSec.addEventListener('click', () => {
+        renderCartDrawer();
+        modalCart.showModal();
+      });
+      document.getElementById('btn-clear-cart').addEventListener('click', () => {
+        cart = [];
+        updateCartBar();
+        modalCart.close();
+      });
+      document.getElementById('btn-drawer-checkout').addEventListener('click', () => {
+        modalCart.close();
+        openCheckoutModal();
+      });
+
+      // Modal 4: Checkout & Split Payment & Receipt
+      const modalCheckout = document.getElementById('modal-checkout');
+      const stepPayment = document.getElementById('checkout-step-payment');
+      const stepReceipt = document.getElementById('checkout-step-receipt');
+
+      function openCheckoutModal() {
+        stepPayment.classList.remove('hidden');
+        stepReceipt.classList.add('hidden');
+        document.getElementById('checkout-total-amount').textContent = formatBRL(getCartTotal());
+        setPayMode('single');
+        modalCheckout.showModal();
+      }
+
+      btnCheckout.addEventListener('click', openCheckoutModal);
+
+      function setPayMode(mode) {
+        const isSingle = mode === 'single';
+        document.getElementById('pay-mode-single').className = isSingle
+          ? 'py-2.5 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md'
+          : 'py-2.5 px-3 rounded-sm text-light-on-surface-variant font-label text-label-md';
+        document.getElementById('pay-mode-split').className = !isSingle
+          ? 'py-2.5 px-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md'
+          : 'py-2.5 px-3 rounded-sm text-light-on-surface-variant font-label text-label-md';
+        document.getElementById('panel-single-payment').classList.toggle('hidden', !isSingle);
+        document.getElementById('panel-split-payment').classList.toggle('hidden', isSingle);
+        if (!isSingle) rebuildSplitList();
+      }
+
+      document.getElementById('pay-mode-single').addEventListener('click', () => setPayMode('single'));
+      document.getElementById('pay-mode-split').addEventListener('click', () => setPayMode('split'));
+
+      document.querySelectorAll('.single-method-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedSingleMethod = btn.dataset.method;
+          document.querySelectorAll('.single-method-btn').forEach(b => {
+            const active = b.dataset.method === selectedSingleMethod;
+            b.classList.toggle('border-2', active);
+            b.classList.toggle('border-light-primary', active);
+            b.classList.toggle('bg-light-surface-container-low', active);
+            b.classList.toggle('border', !active);
+            b.classList.toggle('border-light-outline-variant', !active);
+            b.classList.toggle('bg-light-surface-container-lowest', !active);
+          });
+          document.getElementById('btn-confirm-single-pay').querySelector('span').textContent = `Confirmar pagamento via ${selectedSingleMethod}`;
+        });
+      });
+
+      function rebuildSplitList() {
+        const total = getCartTotal();
+        const each = total / splitPeople;
+        splitPayments = Array.from({ length: splitPeople }, (_, i) => ({
+          person: i + 1,
+          amount: each,
+          method: 'Pix',
+          paid: false
+        }));
+        renderSplitList();
+      }
+
+      function renderSplitList() {
+        document.getElementById('split-people-count').textContent = splitPeople;
+        const container = document.getElementById('split-list');
+        container.innerHTML = splitPayments.map((sp, idx) => `
+          <div class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-lg border ${sp.paid ? 'bg-success-container border-success' : 'bg-light-surface-container-low border-light-outline-variant'}">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface">Pessoa ${sp.person}</p>
+              <p class="font-mono text-mono-md text-light-primary tabular-nums">${formatBRL(sp.amount)}</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <select data-split-idx="${idx}" class="split-method-select rounded-md border border-light-outline-variant bg-light-surface-container-lowest py-1.5 px-2 font-label text-label-md text-light-on-surface" ${sp.paid ? 'disabled' : ''}>
+                <option value="Pix" ${sp.method === 'Pix' ? 'selected' : ''}>Pix</option>
+                <option value="Crédito" ${sp.method === 'Crédito' ? 'selected' : ''}>Crédito</option>
+                <option value="Débito" ${sp.method === 'Débito' ? 'selected' : ''}>Débito</option>
+                <option value="Dinheiro" ${sp.method === 'Dinheiro' ? 'selected' : ''}>Dinheiro</option>
+              </select>
+              <button type="button" data-pay-idx="${idx}" class="split-pay-btn px-3 py-2 rounded-md font-label text-label-md ${sp.paid ? 'bg-success text-on-success' : 'bg-light-primary text-light-on-primary'}">
+                ${sp.paid ? 'Pago' : 'Receber'}
+              </button>
+            </div>
+          </div>
+        `).join('');
+
+        document.querySelectorAll('.split-method-select').forEach(sel => {
+          sel.addEventListener('change', () => {
+            splitPayments[parseInt(sel.dataset.splitIdx, 10)].method = sel.value;
+          });
+        });
+        document.querySelectorAll('.split-pay-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = parseInt(btn.dataset.payIdx, 10);
+            splitPayments[idx].paid = !splitPayments[idx].paid;
+            renderSplitList();
+          });
+        });
+
+        const allPaid = splitPayments.every(s => s.paid);
+        document.getElementById('btn-finish-split').disabled = !allPaid;
+      }
+
+      document.getElementById('split-minus').addEventListener('click', () => {
+        if (splitPeople > 2) {
+          splitPeople--;
+          rebuildSplitList();
+        }
+      });
+      document.getElementById('split-plus').addEventListener('click', () => {
+        if (splitPeople < 6) {
+          splitPeople++;
+          rebuildSplitList();
+        }
+      });
+
+      function showReceipt(paymentSummary) {
+        stepPayment.classList.add('hidden');
+        stepReceipt.classList.remove('hidden');
+        document.getElementById('receipt-sent-feedback').classList.add('hidden');
+        document.getElementById('customer-contact').value = '';
+        const now = new Date();
+        document.getElementById('receipt-datetime').textContent = now.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+        document.getElementById('receipt-items').innerHTML = cart.map(item => `
+          <div class="flex justify-between tabular-nums">
+            <span>${item.product.byWeight ? 'Balança • ' : item.qty + 'x '}${item.product.name}</span>
+            <span>${formatBRL(getItemTotal(item))}</span>
+          </div>
+        `).join('');
+        document.getElementById('receipt-payment-info').textContent = paymentSummary;
+        document.getElementById('receipt-total').textContent = formatBRL(getCartTotal());
+      }
+
+      document.getElementById('btn-confirm-single-pay').addEventListener('click', () => {
+        showReceipt(`Pago via ${selectedSingleMethod}`);
+      });
+      document.getElementById('btn-finish-split').addEventListener('click', () => {
+        const methodsSummary = splitPayments.map(s => `P${s.person}: ${s.method}`).join(' • ');
+        showReceipt(`Dividido (${splitPeople}x) — ${methodsSummary}`);
+      });
+
+      document.getElementById('btn-send-receipt').addEventListener('click', () => {
+        const contact = document.getElementById('customer-contact').value.trim() || 'WhatsApp do cliente';
+        const fb = document.getElementById('receipt-sent-feedback');
+        fb.textContent = `Comprovante enviado com sucesso para ${contact}!`;
+        fb.classList.remove('hidden');
+      });
+
+      document.getElementById('btn-new-sale').addEventListener('click', () => {
+        cart = [];
+        updateCartBar();
+        modalCheckout.close();
+      });
+
+      // Generic close buttons
+      document.querySelectorAll('[data-close-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (btn.dataset.closeModal === 'modal-camera') stopCamera();
+          document.getElementById(btn.dataset.closeModal).close();
+        });
+      });
+
+      // Init
+      updateCartBar();
+    })();
+  </script>
+
+
+</body></html>
