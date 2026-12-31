@@ -27,3 +27,9 @@ mobile-android/local.properties
 .vscode/
 .DS_Store
 .env
+
+# Android
+.gradle/
+build/
+local.properties
+.idea/

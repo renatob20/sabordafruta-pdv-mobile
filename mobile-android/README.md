@@ -1,6 +1,13 @@
 # App Android
 
-Ainda sem código. Estrutura e escolhas sugeridas para o início; o desenvolvedor mobile pode ajustar.
+Início do app: **tela de venda** (self-service, categorias, grade de produtos e barra do carrinho) e as
+primeiras regras no módulo `domain`. Catálogo fictício, sem fotos e sem banco local; self-service,
+"Ver itens" e "Fechar venda" ainda só avisam que são a próxima etapa.
+
+Para rodar: abra a pasta `mobile-android/` no Android Studio, ou `./gradlew :domain:test :app:assembleDebug`
+(JDK 17 e Android SDK 35). O GitHub Actions (`android.yml`) gera o APK de teste.
+
+Escolhas sugeridas; o desenvolvedor mobile pode ajustar.
 As regras estão em `docs/06-regras-de-negocio.md`.
 
 ## Stack sugerida
